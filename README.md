@@ -24,9 +24,9 @@ The polarity-switching system consists of four main components:
 
 The connection diagram is stored at:
 
-`C:\Users\searango\Downloads\DiagramConexionSwtichinPolaroty.drawio (1).png`
 
-![Figure 1. Electrical connection diagram](<C:/Users/searango/Downloads/DiagramConexionSwtichinPolaroty.drawio (1).png>)
+
+![Figure 1. Electrical connection diagram](<./Images/DiagramConexionSwtichinPolaroty.drawio (2).svg>)
 
 ### Table 1. Components and specifications
 
