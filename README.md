@@ -75,3 +75,5 @@ values command maximum drive in opposite directions; they are not a run/stop
 pair. A value of `0` stops the driver. The actual polarity reversal at the
 electrolyzer depends on the MD20A and relay/H-bridge wiring, so verify the
 connections and operation before energizing the cell.
+
+Before energizing the system, contact **searango@ttu.edu**.
