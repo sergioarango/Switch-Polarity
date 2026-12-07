@@ -17,12 +17,6 @@
  * Arduino D4  - Motor Driver DIR Input
  * Arduino GND - Motor Driver GND
  *
- *
- * AUTHOR   : Kong Wai Weng
- * COMPANY  : Cytron Technologies Sdn Bhd
- * WEBSITE  : www.cytron.io
- * EMAIL    : support@cytron.io
- *
  *******************************************************************************/
 
  #include "CytronMotorDriver.h"
